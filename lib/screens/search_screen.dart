@@ -94,7 +94,7 @@ class _SearchScreenState extends State<SearchScreen> {
                 setState(() {});
               },
               decoration: InputDecoration(
-                hintText: 'Title or date (e.g. 24/12/2026)',
+                hintText: 'Title or date',
                 prefixIcon: const Icon(Icons.search),
                 suffixIcon: IconButton(
                   icon: const Icon(Icons.clear),
