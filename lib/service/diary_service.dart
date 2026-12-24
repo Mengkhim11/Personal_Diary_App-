@@ -7,7 +7,7 @@ class DiaryService {
 
   DiaryService(this.diary);
 
-  // Add a new diary entry
+  // Add new diary entry
   void addEntry(DiaryEntry entry) {
     if (entry.title.isEmpty) {
       throw Exception('Title cannot be empty.');
@@ -60,7 +60,7 @@ class DiaryService {
 
   // Search entries by title or content
   List<DiaryEntry> searchEntries(String keyword) {
-    final query = keyword.trim().toLowerCase();
+    final query = keyword.toLowerCase();
 
     if (query.isEmpty) {
       return [];

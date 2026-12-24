@@ -41,13 +41,13 @@
       "name": "flutter",
       "rootUri": "file:///C:/Users/MSI%2017/flutter/packages/flutter",
       "packageUri": "lib/",
-      "languageVersion": "3.11"
+      "languageVersion": "3.13"
     },
     {
       "name": "flutter_test",
       "rootUri": "file:///C:/Users/MSI%2017/flutter/packages/flutter_test",
       "packageUri": "lib/",
-      "languageVersion": "3.11"
+      "languageVersion": "3.13"
     },
     {
       "name": "leak_tracker",
@@ -66,6 +66,12 @@
       "rootUri": "file:///C:/Users/MSI%2017/AppData/Local/Pub/Cache/hosted/pub.dev/leak_tracker_testing-3.0.2",
       "packageUri": "lib/",
       "languageVersion": "3.2"
+    },
+    {
+      "name": "listen",
+      "rootUri": "file:///C:/Users/MSI%2017/AppData/Local/Pub/Cache/hosted/pub.dev/listen-1.0.1",
+      "packageUri": "lib/",
+      "languageVersion": "3.10"
     },
     {
       "name": "matcher",
@@ -95,7 +101,7 @@
       "name": "sky_engine",
       "rootUri": "file:///C:/Users/MSI%2017/flutter/bin/cache/pkg/sky_engine",
       "packageUri": "lib/",
-      "languageVersion": "3.11"
+      "languageVersion": "3.13"
     },
     {
       "name": "source_span",
@@ -129,13 +135,13 @@
     },
     {
       "name": "test_api",
-      "rootUri": "file:///C:/Users/MSI%2017/AppData/Local/Pub/Cache/hosted/pub.dev/test_api-0.7.12",
+      "rootUri": "file:///C:/Users/MSI%2017/AppData/Local/Pub/Cache/hosted/pub.dev/test_api-0.7.14",
       "packageUri": "lib/",
-      "languageVersion": "3.10"
+      "languageVersion": "3.11"
     },
     {
       "name": "vector_math",
-      "rootUri": "file:///C:/Users/MSI%2017/AppData/Local/Pub/Cache/hosted/pub.dev/vector_math-2.4.4",
+      "rootUri": "file:///C:/Users/MSI%2017/AppData/Local/Pub/Cache/hosted/pub.dev/vector_math-2.4.3",
       "packageUri": "lib/",
       "languageVersion": "3.10"
     },
@@ -153,8 +159,8 @@
     }
   ],
   "generator": "pub",
-  "generatorVersion": "3.13.5",
+  "generatorVersion": "3.14.0",
   "flutterRoot": "file:///C:/Users/MSI%2017/flutter",
-  "flutterVersion": "3.47.7",
+  "flutterVersion": "3.50.1",
   "pubCache": "file:///C:/Users/MSI%2017/AppData/Local/Pub/Cache"
 }
