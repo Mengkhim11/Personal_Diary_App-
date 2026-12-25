@@ -31,7 +31,7 @@ class _PersonalDiaryAppState extends State<PersonalDiaryApp> {
       entryId: '2',
       title: 'I have a crush',
       content:
-          'I think i have a crush on someone. She is so cute and funny. I want to confess my feelings to him but im too scared.',
+          'I think i have a crush on someone. She is so cute and funny. I want to confess my feelings to her but im too scared.',
       date: DateTime.now().subtract(const Duration(days: 1)),
       mood: Mood.excited,
     ),
