@@ -29,9 +29,9 @@ class _PersonalDiaryAppState extends State<PersonalDiaryApp> {
     ),
     DiaryEntry(
       entryId: '2',
-      title: 'Flutter Project Progress',
+      title: 'I have a crush',
       content:
-          'Started building my personal diary app UI in Flutter. The calendar and PIN lock screen look super clean!',
+          'I think i have a crush on someone. She is so cute and funny. I want to confess my feelings to him but im too scared.',
       date: DateTime.now().subtract(const Duration(days: 1)),
       mood: Mood.excited,
     ),
