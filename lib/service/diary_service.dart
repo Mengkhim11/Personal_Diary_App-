@@ -7,7 +7,6 @@ class DiaryService {
 
   DiaryService(this.diary);
 
-  // Add new diary entry
   void addEntry(DiaryEntry entry) {
     if (entry.title.isEmpty) {
       throw Exception('Title cannot be empty.');
@@ -24,7 +23,6 @@ class DiaryService {
     diary.addEntry(entry);
   }
 
-  // Update an existing diary entry
   void updateEntry(DiaryEntry updatedEntry) {
     final index = diary.entries.indexWhere(
       (entry) => entry.entryId == updatedEntry.entryId,
@@ -45,7 +43,6 @@ class DiaryService {
     diary.entries[index] = updatedEntry;
   }
 
-  // Delete a diary entry
   void deleteEntry(String entryId) {
     final index = diary.entries.indexWhere(
       (entry) => entry.entryId == entryId,
@@ -58,7 +55,6 @@ class DiaryService {
     diary.entries.removeAt(index);
   }
 
-  // Search entries by title or content
   List<DiaryEntry> searchEntries(String keyword) {
     final query = keyword.toLowerCase();
 
@@ -72,7 +68,6 @@ class DiaryService {
     }).toList();
   }
 
-  // Find entries for a specific date
   List<DiaryEntry> getEntriesByDate(DateTime date) {
     return diary.entries.where((entry) {
       return entry.date.year == date.year &&
